@@ -1,60 +1,60 @@
 [[FreeBSDSysroot]]
 arch = "aarch64"
-git-tree-sha1 = "0deb4c3ccc7de714c618cb028479d13c7fc65d7f"
+git-tree-sha1 = "8bd187bcceb59df64b1f4b5dc56af36c0d30e79b"
 os = "freebsd"
 os_version = "14.1.0"
 
     [[FreeBSDSysroot.download]]
-    sha256 = "5a9455aa27925ad433b9e20d43057e0485d679369d2e473d27305a8352f27e53"
-    url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.1/FreeBSDSysroot-FreeBSDSysroot-v14.1.1-aarch64-unknown-freebsd14.1.tar.gz"
+    sha256 = "50abef66f62b153561172d29713f671ea64fea57e117d9a6de7c9d389af9d407"
+    url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.2/FreeBSDSysroot.v14.1.2.aarch64-unknown-freebsd14.1.tar.gz"
 [[FreeBSDSysroot]]
 arch = "x86_64"
-git-tree-sha1 = "8ab58422b969b045ec0d9bce8ffc06d27a7c5de1"
+git-tree-sha1 = "ae9dac488e59be7b6f1e0200041ee992805ccfe4"
 os = "freebsd"
 os_version = "14.1.0"
 
     [[FreeBSDSysroot.download]]
-    sha256 = "9928f6e41e0806c0509bb9fe16548fc3c63cac76ed268ba5463f653ff18645bf"
-    url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.1/FreeBSDSysroot-FreeBSDSysroot-v14.1.1-x86_64-unknown-freebsd14.1.tar.gz"
+    sha256 = "1bcf7581b47d1687a0de25208ed1d78d3248464ab008f92ab72d814b2d4ee223"
+    url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.2/FreeBSDSysroot.v14.1.2.x86_64-unknown-freebsd14.1.tar.gz"
 
 [[FreeBSDSysroot-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "c91e4bf4200b3f004f075de20aaeb87b9821af88"
+git-tree-sha1 = "20ebdbab4c279169516b4d216f427d384200ee7c"
 lazy = true
 os = "freebsd"
 os_version = "14.1.0"
 
     [[FreeBSDSysroot-build_log.download]]
-    sha256 = "5a76362546e59d70630ae5ffd8c9943ea2861678f5c324dd9765a8926de32e42"
-    url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.1/FreeBSDSysroot-build_log-v14.1.1-aarch64-unknown-freebsd14.1.tar.gz"
+    sha256 = "f0583cb541bfd676a1287a23d08333004f8bfd50a174903f2189723b60a93b4c"
+    url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.2/FreeBSDSysroot-build_log.v14.1.2.aarch64-unknown-freebsd14.1.tar.gz"
 [[FreeBSDSysroot-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "9e70b2a3b2162c287bb67a8cc7624a09cf9d66e7"
+git-tree-sha1 = "ce75a0d490b0a51a7caa2847cd7f3d06d27910c3"
 lazy = true
 os = "freebsd"
 os_version = "14.1.0"
 
     [[FreeBSDSysroot-build_log.download]]
-    sha256 = "6e10f81fff2604d353dccb20b13ff12b20b2dbe2c1810ee90f11e08a1deca561"
-    url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.1/FreeBSDSysroot-build_log-v14.1.1-x86_64-unknown-freebsd14.1.tar.gz"
+    sha256 = "ff4cbe42515f944a9d3a3b0cafe955a395b0f151169e5244ddc4b4253dd392cb"
+    url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.2/FreeBSDSysroot-build_log.v14.1.2.x86_64-unknown-freebsd14.1.tar.gz"
 
 [[FreeBSDSysroot-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "e6c3edfdc3f6fcff616973cc13fc8aac64be866d"
+git-tree-sha1 = "ce574d6934461a6c61d5f9a6dddc3fbb30bddb24"
 lazy = true
 os = "freebsd"
 os_version = "14.1.0"
 
     [[FreeBSDSysroot-extract_log.download]]
-    sha256 = "0a6873070c13f6cdd340c5ac7b9ab0cc7e118a42e0f78547dfaac90d421cff54"
-    url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.1/FreeBSDSysroot-extract_log-v14.1.1-aarch64-unknown-freebsd14.1.tar.gz"
+    sha256 = "7c352ea590088d3b5544e18e8d60542ebf65de6d571c3d92f567ed641b69fc2d"
+    url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.2/FreeBSDSysroot-extract_log.v14.1.2.aarch64-unknown-freebsd14.1.tar.gz"
 [[FreeBSDSysroot-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "43374f05ee997af8504f6c87eb8901f406fa1c2b"
+git-tree-sha1 = "af807e3e3e14a57cb3a5ed6971972cb1912561f5"
 lazy = true
 os = "freebsd"
 os_version = "14.1.0"
 
     [[FreeBSDSysroot-extract_log.download]]
-    sha256 = "3be0a1e6ce4df73f38499d4239a1e98908f7b5b68bddf86a0870099c741b7cea"
-    url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.1/FreeBSDSysroot-extract_log-v14.1.1-x86_64-unknown-freebsd14.1.tar.gz"
+    sha256 = "dffe990773d98a34fa94ae6b60d798abd6a900e96d3b2b7432585f7d274ebf54"
+    url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.2/FreeBSDSysroot-extract_log.v14.1.2.x86_64-unknown-freebsd14.1.tar.gz"

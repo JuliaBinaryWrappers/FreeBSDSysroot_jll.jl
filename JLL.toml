@@ -1,4 +1,4 @@
-version = "14.1.1"
+version = "14.1.2"
 format_version = "1.0"
 name = "FreeBSDSysroot"
 julia_compat = "1.6"
@@ -12,11 +12,11 @@ lazy = "false"
 src_version = "14.1.0"
 
     [builds.artifact]
-    treehash = "sha1:8ab58422b969b045ec0d9bce8ffc06d27a7c5de1"
+    treehash = "sha1:ae9dac488e59be7b6f1e0200041ee992805ccfe4"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:9928f6e41e0806c0509bb9fe16548fc3c63cac76ed268ba5463f653ff18645bf"
-        url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.1/FreeBSDSysroot-FreeBSDSysroot-v14.1.1-x86_64-unknown-freebsd14.1.tar.gz"
+        tarball_hash = "sha256:1bcf7581b47d1687a0de25208ed1d78d3248464ab008f92ab72d814b2d4ee223"
+        url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.2/FreeBSDSysroot.v14.1.2.x86_64-unknown-freebsd14.1.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYRIGHT"
@@ -37,18 +37,18 @@ src_version = "14.1.0"
     dont_dlopen = true
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:43374f05ee997af8504f6c87eb8901f406fa1c2b"
+    treehash = "sha1:af807e3e3e14a57cb3a5ed6971972cb1912561f5"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:3be0a1e6ce4df73f38499d4239a1e98908f7b5b68bddf86a0870099c741b7cea"
-        url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.1/FreeBSDSysroot-extract_log-v14.1.1-x86_64-unknown-freebsd14.1.tar.gz"
+        tarball_hash = "sha256:dffe990773d98a34fa94ae6b60d798abd6a900e96d3b2b7432585f7d274ebf54"
+        url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.2/FreeBSDSysroot-extract_log.v14.1.2.x86_64-unknown-freebsd14.1.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:9e70b2a3b2162c287bb67a8cc7624a09cf9d66e7"
+    treehash = "sha1:ce75a0d490b0a51a7caa2847cd7f3d06d27910c3"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:6e10f81fff2604d353dccb20b13ff12b20b2dbe2c1810ee90f11e08a1deca561"
-        url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.1/FreeBSDSysroot-build_log-v14.1.1-x86_64-unknown-freebsd14.1.tar.gz"
+        tarball_hash = "sha256:ff4cbe42515f944a9d3a3b0cafe955a395b0f151169e5244ddc4b4253dd392cb"
+        url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.2/FreeBSDSysroot-build_log.v14.1.2.x86_64-unknown-freebsd14.1.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:883c05e1c24d459c1a7c4401ec5e5c824cb05006"
@@ -66,11 +66,11 @@ lazy = "false"
 src_version = "14.1.0"
 
     [builds.artifact]
-    treehash = "sha1:0deb4c3ccc7de714c618cb028479d13c7fc65d7f"
+    treehash = "sha1:8bd187bcceb59df64b1f4b5dc56af36c0d30e79b"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:5a9455aa27925ad433b9e20d43057e0485d679369d2e473d27305a8352f27e53"
-        url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.1/FreeBSDSysroot-FreeBSDSysroot-v14.1.1-aarch64-unknown-freebsd14.1.tar.gz"
+        tarball_hash = "sha256:50abef66f62b153561172d29713f671ea64fea57e117d9a6de7c9d389af9d407"
+        url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.2/FreeBSDSysroot.v14.1.2.aarch64-unknown-freebsd14.1.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYRIGHT"
@@ -91,18 +91,18 @@ src_version = "14.1.0"
     dont_dlopen = true
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:e6c3edfdc3f6fcff616973cc13fc8aac64be866d"
+    treehash = "sha1:ce574d6934461a6c61d5f9a6dddc3fbb30bddb24"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:0a6873070c13f6cdd340c5ac7b9ab0cc7e118a42e0f78547dfaac90d421cff54"
-        url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.1/FreeBSDSysroot-extract_log-v14.1.1-aarch64-unknown-freebsd14.1.tar.gz"
+        tarball_hash = "sha256:7c352ea590088d3b5544e18e8d60542ebf65de6d571c3d92f567ed641b69fc2d"
+        url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.2/FreeBSDSysroot-extract_log.v14.1.2.aarch64-unknown-freebsd14.1.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:c91e4bf4200b3f004f075de20aaeb87b9821af88"
+    treehash = "sha1:20ebdbab4c279169516b4d216f427d384200ee7c"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:5a76362546e59d70630ae5ffd8c9943ea2861678f5c324dd9765a8926de32e42"
-        url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.1/FreeBSDSysroot-build_log-v14.1.1-aarch64-unknown-freebsd14.1.tar.gz"
+        tarball_hash = "sha256:f0583cb541bfd676a1287a23d08333004f8bfd50a174903f2189723b60a93b4c"
+        url = "https://github.com/JuliaBinaryWrappers/FreeBSDSysroot_jll.jl/releases/download/FreeBSDSysroot-v14.1.2/FreeBSDSysroot-build_log.v14.1.2.aarch64-unknown-freebsd14.1.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:883c05e1c24d459c1a7c4401ec5e5c824cb05006"
